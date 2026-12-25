@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="게임과 음악, 콘텐츠에 관한 개인 리뷰와 창작 아이디어 노트.">
+<title>콘텐츠 리뷰 아카이브 | REVIEW ARCHIVE</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./script.js" defer></script>
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+ <div class="header-inner">
+  <a class="brand" href="index.html" aria-label="리뷰 아카이브 처음"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>REVIEW<span class="brand-accent"> ARCHIVE</span></span></a>
+  <nav class="main-nav" aria-label="주 메뉴"><div class="nav-item nav-home"><a class="nav-link active" href="index.html" aria-current="page">메인</a></div><div class="nav-item"><a class="nav-link" href="games.html">게임</a><button class="nav-toggle" type="button" aria-label="게임 리뷰 하위 메뉴" aria-expanded="false" aria-controls="menu-game"><span class="chevron" aria-hidden="true"></span></button><div class="nav-panel" id="menu-game" hidden><div class="menu-group"><a class="menu-item menu-group-label" href="games.html#game-hoyo">HoYoverse</a><div class="menu-nested"><a class="menu-item " href="games.html#genshin">원신</a><a class="menu-item nested-music" href="music.html#music-genshin">관련 음악</a><a class="menu-item " href="games.html#zzz">젠레스 존 제로</a><span class="menu-disabled" aria-disabled="true">관련 음악 <span>미등록</span></span><a class="menu-item " href="games.html#star-rail">붕괴: 스타레일</a><a class="menu-item nested-music" href="music.html#music-hsr">관련 음악</a><a class="menu-item record-menu" href="games.html#honkai3rd-record">붕괴 3rd · 플레이 기록</a></div></div><span class="menu-disabled" aria-disabled="true">Steam <span>미등록</span></span><span class="menu-disabled" aria-disabled="true">기타 모바일 <span>미등록</span></span></div></div><div class="nav-item"><a class="nav-link" href="music.html">음악</a><button class="nav-toggle" type="button" aria-label="음악 리뷰 하위 메뉴" aria-expanded="false" aria-controls="menu-music"><span class="chevron" aria-hidden="true"></span></button><div class="nav-panel" id="menu-music" hidden><div class="menu-group"><a class="menu-item menu-group-label" href="music.html#music-hsr">게임 OST</a><div class="menu-nested"><a class="menu-item " href="music.html#music-hsr">붕괴: 스타레일</a><a class="menu-item " href="music.html#music-genshin">원신</a></div></div><div class="menu-group"><a class="menu-item menu-group-label" href="music.html#music-jpop">J-POP</a></div><span class="menu-disabled" aria-disabled="true">기타 음악 <span>미등록</span></span></div></div><div class="nav-item"><a class="nav-link" href="contents.html">콘텐츠</a><button class="nav-toggle" type="button" aria-label="콘텐츠 리뷰 하위 메뉴" aria-expanded="false" aria-controls="menu-contents"><span class="chevron" aria-hidden="true"></span></button><div class="nav-panel" id="menu-contents" hidden><span class="menu-disabled" aria-disabled="true">영상 / 애니메이션 <span>미등록</span></span><span class="menu-disabled" aria-disabled="true">소설 / 문학 <span>미등록</span></span><span class="menu-disabled" aria-disabled="true">기타 콘텐츠 <span>미등록</span></span></div></div><div class="nav-item"><a class="nav-link" href="ideas.html">아이디어 노트</a><button class="nav-toggle" type="button" aria-label="아이디어 노트 하위 메뉴" aria-expanded="false" aria-controls="menu-ideas"><span class="chevron" aria-hidden="true"></span></button><div class="nav-panel" id="menu-ideas" hidden><div class="menu-group"><a class="menu-item menu-group-label" href="ideas.html#idea-cthulhu">게임 기획</a></div><div class="menu-group"><a class="menu-item menu-group-label" href="ideas.html#ideas-ai">AI 관련 고찰</a></div><div class="menu-group"><a class="menu-item menu-group-label" href="ideas.html#ideas-creation">창작 회고</a></div></div></div></nav>
+  <a class="portfolio-link" href="https://kina98.github.io/">포트폴리오 <span aria-hidden="true">↗</span></a>
+ </div>
+</header>
+<main class="site-main" id="main">
+ <div class="intro" id="top">
+  <div class="intro-main">
+   <h1>콘텐츠 리뷰 아카이브</h1>
+   <p>게임, 음악 그리고 콘텐츠에 대한 감상과 기획의 기록.</p>
+  </div>
+  <div class="search-box">
+   <label class="sr-only" for="search">최신 게시글 검색</label>
+   <span class="search-icon" aria-hidden="true"></span>
+   <input id="search" type="search" placeholder="최신 게시글 검색" autocomplete="off">
+   <button id="clear-search" aria-label="검색어 지우기" type="button" hidden>×</button>
+  </div>
+ </div>
+ <p id="result-count" class="result-count" aria-live="polite" hidden></p>
+ <div id="no-results" class="empty-box" hidden><p>일치하는 게시글이 없습니다.</p><button id="reset-search" type="button">전체 게시글 보기</button></div>
+ <div class="latest-note latest-note-top"><span class="latest-label">최신 아이디어</span><a href="ideas.html#idea-cthulhu">수호수와 함께하는 코즈믹 호러 전술 게임 <span aria-hidden="true">→</span></a></div>
+ <section id="latest" class="archive-section latest-reviews" aria-labelledby="latest-heading"><div class="section-heading" id="latest-heading"><div><span class="section-en">LATEST POSTS</span><h2>최신 게시글</h2></div></div><div class="featured-grid" aria-label="최신 게시글 목록"><article class="featured-post search-item" data-category="game">
+  <a class="featured-card" href="games.html#star-rail">
+    <div class="featured-media featured-media-1">
+      <img class="featured-cover" data-src="assets/images/star-rail.webp" alt="붕괴: 스타레일 대표 이미지" decoding="async" hidden>
+      <span class="cover-placeholder">이미지 미등록</span>
+    </div>
+    <div class="featured-copy">
+      <p class="featured-kicker">게임 리뷰</p>
+      <h3>붕괴: 스타레일</h3>
+      <p class="featured-subtitle">Honkai: Star Rail</p>
+      <p class="featured-excerpt">광활한 우주 세계관과 턴제 전투, 꾸준히 플레이할 수 있었던 이유.</p>
+      <span class="featured-open">게시글 읽기 <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
+ </article><article class="featured-post search-item" data-category="music">
+  <a class="featured-card" href="music.html#literature-lecture">
+    <div class="featured-media featured-media-2">
+      <img class="featured-cover literature-cover" data-src="assets/images/literature-lecture.jpg" alt="문학강의 공식 싱글 재킷" decoding="async" hidden>
+      <span class="cover-placeholder">이미지 미등록</span>
+    </div>
+    <div class="featured-copy">
+      <p class="featured-kicker">음악 리뷰</p>
+      <h3>문학강의(文学講義)</h3>
+      <p class="featured-subtitle">水槽 (suisoh) feat. 相沢</p>
+      <p class="featured-excerpt">화려한 기타와 대화하듯 주고받는 보컬, 문학의 언어에 숨은 관계.</p>
+      <span class="featured-open">게시글 읽기 <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
+ </article><article class="featured-post search-item" data-category="ideas">
+  <a class="featured-card" href="ideas.html#idea-earth">
+    <div class="featured-media featured-media-3">
+      <img class="featured-cover" data-src="assets/images/earth-rebuilding.webp" alt="EARTH RE:BUILDING 세계관 대표 이미지" decoding="async" hidden>
+      <span class="cover-placeholder">대표 이미지</span>
+    </div>
+    <div class="featured-copy">
+      <p class="featured-kicker">창작 회고</p>
+      <h3>EARTH RE:BUILDING</h3>
+      <p class="featured-subtitle">지구를 다시 만들어가는 세계</p>
+      <p class="featured-excerpt">외계 문명과의 전쟁 이후, 재건과 공존을 중심으로 만든 세계관에 관한 회고.</p>
+      <span class="featured-open">게시글 읽기 <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
+ </article></div></section></main>
+<footer class="site-footer"><div><span class="footer-title">REVIEW ARCHIVE</span><span class="footer-description">개인 콘텐츠 감상 및 기획 기록</span></div><a href="https://kina98.github.io/">포트폴리오 ↗</a></footer>
+<button type="button" id="back-top" class="back-top" aria-label="맨 위로 이동" hidden><span aria-hidden="true">↑</span><span>TOP</span></button>
+<div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>
