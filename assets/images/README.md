@@ -8,9 +8,11 @@
 - zzz.webp — 젠레스 존 제로
 - star-rail.webp — 붕괴: 스타레일
 
-## 게임 리뷰 (이미지 등록 대기)
+- trickcal.webp — 트릭컬 리바이브 (메인 카드와 공유, 사용자 제공)
 
-- trickcal.webp — 트릭컬 리바이브 (메인 카드와 공유)
+## 콘텐츠 리뷰
+
+- zzz-void-hunter-weapons.webp — 공허 사냥꾼의 무기와 대공동의 미래 (메인 카드와 공유, 사용자 제공 컷신)
 
 ## 음악 리뷰
 
