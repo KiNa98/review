@@ -6,7 +6,11 @@
 
 - genshin.webp — 원신
 - zzz.webp — 젠레스 존 제로
-- star-rail.webp — 붕괴: 스타레일 (메인 카드와 공유)
+- star-rail.webp — 붕괴: 스타레일
+
+## 게임 리뷰 (이미지 등록 대기)
+
+- trickcal.webp — 트릭컬 리바이브 (메인 카드와 공유)
 
 ## 음악 리뷰
 

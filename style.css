@@ -458,3 +458,21 @@ details[open]>summary .section-toggle{transform:rotate(225deg);margin-top:3px}
 .featured-media .literature-cover,.video-card.literature-video .video-cover .article-cover{object-fit:contain;background:#145797}
 .literature-video .video-cover{background:#145797}
 .literature-video .video-play{align-self:end;justify-self:end;margin:0 12px 12px}
+
+
+/* Five home features: three illustrated review/retrospective cards and two compact editorial notes. */
+.featured-grid.featured-grid-five{grid-template-columns:repeat(6,minmax(0,1fr))}
+.featured-grid-five>.featured-post{grid-column:span 2}
+.featured-grid-five>.featured-post-note{grid-column:span 3}
+.featured-post-note .featured-card{border-top:3px solid #9c937b}
+.featured-post-note .featured-copy{padding:19px 22px 21px}
+.featured-post-note .featured-excerpt{max-width:62ch}
+@media(max-width:760px){
+  .featured-grid.featured-grid-five{gap:13px}
+  .featured-post-note .featured-copy{padding:15px}
+}
+@media(max-width:600px){
+  .featured-grid.featured-grid-five{grid-template-columns:1fr;gap:16px}
+  .featured-grid-five>.featured-post,.featured-grid-five>.featured-post-note{grid-column:auto}
+  .featured-post-note .featured-copy{padding:17px}
+}
